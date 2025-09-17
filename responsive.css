@@ -1,0 +1,214 @@
+body  {
+    margin: 9;
+    width: 100%;
+}
+
+nav {
+    display: flex;
+    justify-content: space-between;
+    padding: 15px 10px;
+    align-items: center;
+    max-width: 100%;
+    margin: 0%;
+    position: sticky;
+    top: 0;
+    height: 10vh;
+    background-color: white;
+}
+
+.left {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+    color: gray;
+    cursor: pointer;
+}
+
+.right {
+    display: flex;
+    gap: 15px;
+    font-weight: 500;
+}
+
+.right button:first-child {
+    border: none;
+    color: #0066f5;
+}
+
+.right button:last-child {
+    border: none;
+    background-color: #0066f5;
+    color: white;
+    padding: 15px 10px;
+    border-radius: 5px;
+    font-weight: 600;
+    font-size: 15px;
+    cursor: pointer;
+}
+
+.menu {
+    display: none;
+}
+
+.menu-container:hover .blue-container {
+    display: block;
+}
+.menu-container {
+    position: relative;
+}
+
+.logo {
+    display: none;
+}
+
+.blue-container{
+    width: 100%;
+    height: 80vh;
+    background-color: #0066f5;
+    padding: 20px 10px 5px 15px;
+    position: absolute;
+    left: 0;
+    top: 0;
+    display: none;
+}
+
+.first-three span{
+    font-size: 35px;
+    color: white;
+    display: block;
+    margin-bottom: 20px;
+}
+
+.other-links span {
+    font-size: 24px;
+    display: block;
+    margin-bottom: 20px;
+    color: #80b3fa;
+}
+
+.other-links {
+    margin-top: 40px;
+}
+
+.right button:first-child {
+    border: none;
+    color: #0066f5;
+    background-color: white;
+    padding: 10px 8px;
+    font-weight: bold;
+}
+
+.right button:last-child {
+    border: none;
+    color: #0066f5;
+    background-color: white;
+    padding: 10px 8px;
+    border-radius: 5px;
+    font-weight: bold;
+}
+
+
+.container {
+    width: 100%;
+    height: 50vh;
+    background-color: black;
+}
+
+.cards {
+    width: 30vw;
+    height: 50vh;
+    border-radius: 10px;
+}
+
+.card {
+    display: grid;
+    justify-content: center;
+    gap: 15px;
+    margin-top: 40px;
+}
+ 
+
+/* Phone */
+@media (max-width: 480px) {
+    .container {
+        background-color: red;
+    }
+
+    .card {
+        grid-template-columns: 1fr;
+    }
+
+    .cards {
+        width: 80vw;
+    }
+}
+
+/* Tablett */
+@media (min-width: 481px) and (max-width: 1023px) {
+    .container {
+        background-color: violet;
+    }
+
+    .card {
+        grid-template-columns: 1fr 1fr;
+    }
+
+    .cards {
+        width: 40vw;
+    }
+}
+
+/* Laptop */
+@media (min-width: 1024px)  {
+    .container {
+        background-color: blue;
+    }
+
+    .card {
+        grid-template-columns: 1fr 1fr 1fr;
+    }
+
+}
+ /* Desktop */
+@media (min-width: 1441px)  {
+    .container {
+        background-color: green;
+    }
+}
+
+.card1 {
+    background-color: green;
+}
+
+.card2 {
+    background-color: blue ;
+}
+
+.card3 {
+    background-color: orange ;
+}
+
+.card4 {
+    background-color: magenta;
+}
+
+.card5 {
+    background-color: black;
+}
+.card6 {
+    background-color: brown;
+}
+
+@media (max-width: 980px) {
+    .left, .right {
+        display: none;
+    }
+
+    .logo {
+        display: block;
+    }
+    
+    .menu {
+        display: block;
+    }
+}

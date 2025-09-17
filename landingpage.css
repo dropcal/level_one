@@ -1,0 +1,77 @@
+.fawwaz {
+    font-size: 100px;
+    margin: 0;
+}
+
+.ademola {
+    display:flex;
+    justify-content: center;
+    text-align: center;
+}
+
+.morak {
+ color: gray;
+}
+
+button{
+    background-color: blueviolet;
+    border:none;
+    color: white;
+    padding: 10px;
+    border-radius: 5px;
+    font-weight: 900;
+    font-size: 15px;
+} 
+span {
+    background-image: linear-gradient(to right,rgb(38, 141, 172),blueviolet);
+    background-clip: text;
+    color: transparent;
+}
+
+.image {
+    height: 300px;
+    /* width: 300px; */
+    background-position: center;
+    background-size: cover;
+    flex: 1;
+    border-radius: 10px;
+}
+
+.bottom {
+    display: flex;
+    margin-top: 100px;
+    gap: 15px;
+
+}
+
+.image1 {
+    background-image: url("./Image/WhatsApp\ Image\ 2025-08-25\ at\ 10.51.14_268a4a62.jpg");
+}
+
+.image2 {
+    background-image: url("./image/WhatsApp\ Image\ 2025-08-25\ at\ 10.51.13_caab20b3.jpg");
+}
+ 
+.image3 {
+    background-image: url("./image/WhatsApp\ Image\ 2025-08-25\ at\ 10.51.12_11163524.jpg");
+}
+
+.image4 {
+    background-image: url("./image/WhatsApp\ Image\ 2025-08-25\ at\ 10.51.15_58a6e70d.jpg");
+
+}
+
+.image5 {
+    background-image: url("./image/WhatsApp\ Image\ 2025-08-25\ at\ 10.51.14_0efd7db3.jpg");
+
+}
+
+.image6 {
+    background-image:url("./image/WhatsApp\ Image\ 2025-08-25\ at\ 10.51.13_f0be4c57.jpg");
+
+}
+
+.image7{
+    background-image: url("./image/WhatsApp\ Image\ 2025-08-25\ at\ 10.51.12_94450837.jpg");
+
+}

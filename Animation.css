@@ -1,0 +1,383 @@
+/* body {
+    display: flex;
+    justify-content: center;
+    flex-direction: column;
+    align-items: center;
+} */
+
+.square {
+    width: 200px;
+    height: 200px;
+    background-color: black;
+    transform: translate(100px, 50px);
+    /* transform: translatex(100px, 50px); */
+    /* transform: rotatex(220deg) */
+}
+
+.image {
+    transform: rotateY(70deg);
+}
+
+.circle {
+    width: 100px;
+    height: 100px;
+    background-color: chartreuse;
+    border-radius: 50%;
+    transform: scale(0.5);
+    /* transform: translate(450px); */
+    animation: zoom 10s ease-in;
+}
+
+.rectangle {
+    width: 100px;
+    height: 100px;
+    background-color: blue;
+    margin-top: 50px;
+    transform: skew(-30deg);
+    animation: run 3s  infinite;
+
+}
+
+@keyframes zoom {
+    to {
+        transform: scale(2.5);
+        background-color: yellow;
+    }
+}
+
+@keyframes run {
+    to {
+        transform: translateX(90vw);
+        width: 200px;
+        height: 200px;
+        border-radius: 50%;
+    }
+}
+
+.car {
+    transform: translate(7px, 30px);
+    animation: car1 2s infinite;
+}
+
+@keyframes car1 {
+    to {
+        transform: translate(1100px, 30px);
+    }
+
+}
+.car2 {
+    transform: translate(-200px, 300px);
+    animation: car2 2s infinite;
+}
+
+@keyframes car2 {
+    to {
+        transform: translate(900px, 300px);
+    }
+}
+p {
+    font-size: 30px;
+    font-weight: bold;
+    padding: 0;
+    margin: 0;
+}
+
+.text-container {
+    display: flex;
+    width: auto;
+    text-align: center;
+    font-family: sans-serif;
+    align-items: center;
+    flex-direction: column;
+    gap: 15px;
+    margin-top: 8%  ;
+}
+
+.blue {
+    color: white;
+    animation: BlueColorChange 5s infinite;
+}
+
+.green {
+    color: white;
+    animation: GreenColorChange 5s infinite;
+}
+
+.gold {
+    color: white;
+    animation: GoldColorChange 5s infinite;
+}
+
+.light-green {
+    color: white;
+    animation: Light-greenColorChange 5s infinite;
+}
+
+@keyframes BlueColorChange {
+    to {
+        color: blue;
+    }
+}
+
+@keyframes GreenColorChange {
+    to {
+        color: Green;
+    }
+}
+@keyframes GoldColorChange {
+    to {
+        color: goldenrod;
+    }
+}
+@keyframes Light-greenColorChange {
+    to {
+        color: lightgreen;
+    }
+}
+
+.rolling-text {
+    width: 100px;
+    height: 100px;
+    background-color: yellow;
+    border-radius: 50%;
+    text-align: center;
+    font-size: 25px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    animation: rotateCircle 5s linear infinite;
+}
+
+@keyframes rotateCircle {
+    to {
+        transform: rotate(360deg);
+    }
+}
+
+.rolling {
+    width: 150px;
+    height: 150px;
+    background-color: green;
+    border-radius: 50%;
+    position: relative;
+}
+
+.static-text {
+    font-size: 35px;
+    font-weight: bold;
+    position: absolute;
+    margin-top: -95px;
+    left: 45px;
+}
+
+.big-container {
+    width: 1100px;
+    height: 500px;
+    background-color: black;
+    display: flex;
+    justify-self: center;
+    align-items: flex-end;
+}
+
+.chart {
+    width: 250px;
+    opacity: 0.3;
+    /* transform: scaleY(0); */
+    animation: grow 4s;
+    transform-origin: bottom;
+}
+.chart1 {
+    background-color: aqua;
+    height: 150px;
+}
+.chart2 {
+    height: 300px;
+    background-color: #e4449d;
+}
+.chart3 {
+    height: 250px;
+    background-color: #14aa56;
+}
+.chart4 {
+    height: 200px;
+    background-color: #0a89f7;
+}
+.chart5 {
+    background-color: #761bd7;
+    height: 150px;
+}
+.chart6 {
+    background-color: #fce108;
+    height: 100px;
+}
+
+@keyframes grow {
+    to {
+        transform:  scaleY(1);
+    }
+    from {
+        transform: scaleY(0);
+    }
+}
+
+.chart1:hover {
+    width: 300px;
+    opacity: 1;
+    animation: onHover 2s ease;
+}
+
+/* @keyframes onHover {
+    to {
+        width: ;
+    }
+} */
+
+.one-income {
+    width: 71%;
+    height: 300px;
+    background-color: #00b4ff;
+    border-top-left-radius: 15px;
+    border-bottom-left-radius: 15px;
+    padding-top: 30px;
+    display: flex;
+    justify-content: end;
+    align-items: end;
+    /* text-align: end; */
+    flex-direction: column;
+    color: #ffffff;
+    justify-content: space-between;
+    overflow: hidden;
+    animation: streams 0.7s ease;
+    transform-origin: left;
+
+
+}
+
+.two-income {
+    width: 29%;
+    height: 300px;
+    background-color: #ffffeb;
+    border-top-right-radius: 15px;
+    border-bottom-right-radius: 15px;
+    padding-top: 30px;
+    display: flex;
+    align-items: end;
+    color: #00b4ff;
+    flex-direction: column;
+    justify-content: space-between;
+    overflow: hidden;
+    animation: streamtwo 1.5s forwards ease  0.5s;
+    transform-origin: left;
+    transform: scaleX(0);
+}
+
+.two-income p {
+    text-align: center;
+}
+
+.income-streams {
+    display: flex;
+    margin-top: 30px;
+    padding: 0 150px;
+}
+
+h4 {
+    font-size: 120px;
+    margin: 0;
+    font-weight: bolder;
+    margin-bottom: -50px;
+}
+
+.income-streams p {
+    font-size: 20px;
+    padding-right: 50px;
+}
+
+@keyframes streams {
+    from { transform: scaleX(0);
+    }
+    to {
+        transform: scaleX(1);
+    }
+}
+
+@keyframes streamtwo {
+    from { 
+        display: none;
+    }
+    to {
+        transform: scaleX(1);
+        display: block;
+    }
+}
+
+.person-stack {
+    width: 100%;
+    height: 80vh;
+    background-color: #fbebff; 
+    display: flex;
+    justify-content: end;
+    align-items: center;  
+    /* margin: 50px; */
+    position: relative;
+}
+
+.stacks1 {
+    width: 250px;
+    height: 50px;
+    background-color: black;
+    animation: falling .5s forwards 2s;
+    visibility: hidden;
+}
+
+.stacks2{
+    width: 280px;
+    height: 50px;
+    background-color: #96e652;
+    animation: falling .5s forwards 1.5s;
+    visibility: hidden;
+}
+
+.stacks3 {
+    width: 300px;
+    height: 70px;
+    background-color: #6223c6;
+    animation: falling .5s forwards 1s;
+    visibility: hidden;
+}
+
+.stacks4 {
+    width: 320px;
+    height: 80px;
+    background-color: #96e652;
+    animation: falling .5s forwards .5s;
+    visibility: hidden;
+}
+
+.stacks5 {
+    width: 350px;
+    height: 100px;
+    background-color: #060f21;
+    animation: falling .5s forwards;
+    visibility: hidden;
+}
+
+.stacks {
+    position: absolute;
+    right: 400px;
+}
+
+.person {
+    z-index: 20;
+}
+
+@keyframes falling {
+    from {
+        transform: translateY(-20px);
+    }
+
+    to {
+        transform: translateY(20px);
+        visibility: visible;
+    }
+}

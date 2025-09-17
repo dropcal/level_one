@@ -1,0 +1,261 @@
+body {
+    max-width: 100%;
+    /* overflow: hidden; */
+    height:550vh;
+}
+
+nav {
+    display: flex;
+    justify-content: space-between;
+    width: auto;
+    height: 50px;
+    padding: 20px 15px;
+    position: sticky;
+    top:0;
+    /* background-color: aquamarine; */
+    /* vw- Viewport width  */
+}
+
+.nav-left {
+    display: flex;
+    align-items: center;
+    gap: 5px;
+}
+
+.nav-right {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+
+}
+
+.corner {
+    width: 150px;
+    height: 30px;
+    border-radius: 25px;
+    border: 1px solid grey;
+    padding: 5px 8px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    align-items: center;
+}
+ .circle{
+    width: 20px;
+    height: 20px;
+    border-radius: 50px;
+    background-color: #649937;
+    text-align: center;
+    color: white;
+ }
+
+ .nav-left:hover {
+    background-color: grey;
+    border-radius: 10px;
+ }
+
+ .corner:hover {
+    background-color: grey;
+ }
+
+ .notification {
+    position: relative;
+    padding: 15px 6px 5px 5px;
+    border-radius: 10px;
+    display: flex;
+    align-items: center;
+ }
+
+ .plus99 {
+    background-color: red;
+    color: white;
+    border-radius: 15px;
+    font-size: 12px;
+    padding: 2px;
+    text-align: center;
+    position: absolute;
+    margin-top: -40px;
+    margin-left: 10px;
+ }
+
+ .notification:hover {
+    background-color: black;
+ }
+
+ .notify {
+    background-color: black;
+    color: white;
+    border-radius: 15px;
+    padding: 10px 12px;
+    position: absolute;
+    margin-top: 80px;
+    margin-left: -25px;
+    font-size: 12px;
+    display: none;
+ }
+
+ .notification:hover .notify {
+    display: block;
+ }
+
+ /* .message {
+    padding: 10px 5px;
+ } */
+
+ .for-you {
+   display: flex;
+   justify-content: space-evenly;
+ }
+
+ .card{
+   width: 18%;
+   height: 120px;
+   border-radius: 20px;
+   display: flex;
+   /* padding:10px 20px; */ 
+   align-items: center;
+   justify-content: space-between;
+
+ }
+
+ .card1 {
+   background-color: #d0d1cf;
+ }
+
+ .card2 {
+   background-color: #8b8884;
+ }
+
+ .card3 {
+   background-color: #b6adaa;
+ }
+
+ .card4 {
+   background-color: #eddd88;
+ }
+
+ .card5 {
+   background-color: #bdbbb2;
+ }
+
+ .card-images {
+   display: flex;
+   position: relative;
+
+ }
+
+ .card-images div {
+   width: 50px;
+   height: 70px;
+   border-radius: 20px;
+   border: 2px solid white;
+   position: absolute;
+   top: -40px;
+   margin-left: 10px;
+   /* margin: 20px;  */
+   background-size: cover;
+ }
+   
+ .card-images div:nth-child(1){
+   /* background-color: red; */
+   transform: rotate(-20deg);
+   background-image: url('./Image/imagefx2.jpg');
+   
+ }
+ .card-images div:nth-child(2){
+   /* background-color: purple; */
+   left: 20px;
+   transform: rotate(-10deg);
+   background-image: url('./Image/imagefx3.jpg');
+ }
+ .card-images div:nth-child(3){
+   /* background-color: green; */
+   left: 50px;
+   transform: rotate(10deg);
+   background-image: url('./Image/imagefx\ 1.jpg');
+ }
+
+ .card-text span:first-child{
+  font-size: 13px;
+  /* padding-right: px; */
+ }
+
+ .card-text span:last-child {
+  font-size: 14px;
+  font-weight: bold;
+ }
+ .card-text{
+  margin-right: 10px;
+ }
+ 
+ .fixed {
+  width: 50px;
+  height: 50px;
+  background-color: white;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 15px;
+  position: fixed;
+  bottom: 10px;
+  right: 20px;
+}
+
+.fixedHover {
+  background-color: black;
+  color: white;
+  padding: 5px 8px;
+  font-size: 20px;
+  text-align: center;
+  border-radius: 15px;
+  font-size: 15px;
+  position: absolute;
+  top: -20PX;
+  display: none;
+}
+
+.fixed:hover .fixedHover {
+  display: block;
+}
+
+main {
+  margin: 20px 10px;
+  display: flex;
+  justify-content: space-evenly;
+}
+
+/* .col {
+  display: flex;
+  justify-content: space-evenly;
+} */
+
+.col-card {
+  width: 200px;
+  height: 300px;
+  background-color: #649937;
+  margin: 20px;
+  background-size: cover;
+  background-position: center;
+  border-radius: 15px ;
+}
+
+/* .col .col-card:nth-child(1) {
+  background-image: url('./Image/3PCS\ Men\'s\ Suit\ Solid\ Color\ Hollow-Out\ Business\ Suit\ Jacket\ Vest\ Pants\ Modern\ Fit\ Wedding\ Party\ Formal\,\ Long\ Sleeves\,\ Machine\ Washable\,\ Spring_Fall.jpg');
+}
+.col .col-card:nth-child(2) {
+  background-image: url('./Image/500+\ Mini\ Wedding\ Dresses\ For\ That\ Classy\ Casual\ Look.jpg');
+
+}
+.col .col-card:nth-child(3) {
+  background-image: url('./Image/Charming\ One\ Shoulder\ Long\ Sleeves\ Mermaid\ Wedding\ Dress\ With\ Ruffles\ Long.jpg') ;
+
+}
+.col .col-card:nth-child(4) {
+  background-image: url('./Image/Jeeva\ Fashions\ New\ Stylish\ Partywear\ Formal\ Grey\ Color\ Designer\ Coat\ Pant\ Suit\ For\ Men_.jpg');
+
+}
+.col .col-card:nth-child(5) {
+  background-image: url('./Image/Men\'s\ 3-piece\ Suit\ _\ Wedding\ Suit\ Men\ _\ Slim\ Fit\ Prom\ Wear\ Groom\ Attire\,\ Tailored\ Business\ Suit\,\ Luxury\ Formal\ Outfit\,\ New\ Arrival\ Men\ Suits\ -\ Etsy.jpg');
+
+} */
+
